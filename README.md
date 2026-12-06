@@ -1,4 +1,4 @@
-# Quanwei Dai
+# Quanwei (David) Dai
 
 Personal academic website hosted on GitHub Pages.
 
