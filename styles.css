@@ -1,10 +1,10 @@
 :root {
   --text: #1d1d1f;
-  --muted: #6e6e73;
+  --muted: #86868b;
   --line: #d2d2d7;
   --bg: #ffffff;
   --alt: #f5f5f7;
-  --link: #0066cc;
+  --link: #0071e3;
   --max: 1120px;
 }
 
@@ -104,7 +104,7 @@ h2 {
   line-height: 1.08;
 }
 
-.feature { padding: 88px 22px; }
+.feature { padding: 100px 22px; }
 .feature.alt { background: var(--alt); }
 
 .feature-grid {
@@ -136,8 +136,8 @@ figcaption {
   max-width: 640px;
 }
 
-.band { background: var(--alt); padding: 88px 22px; }
-#papers { background: #fff; padding: 88px 22px; }
+.band { background: var(--alt); padding: 100px 22px; }
+#papers { background: #fff; padding: 100px 22px; }
 #contact { background: var(--alt); }
 
 .narrow { max-width: 760px; margin: 0 auto; }
