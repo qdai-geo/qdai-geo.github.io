@@ -108,17 +108,17 @@ h2 {
 .feature.alt { background: var(--alt); }
 
 .feature-grid {
-  max-width: var(--max);
+  max-width: 1240px;
   margin: 0 auto;
   display: grid;
-  gap: 36px;
-  align-items: center;
+  gap: 28px;
 }
 
-.copy p { margin-top: 16px; font-size: 19px; line-height: 1.45; color: #424245; max-width: 420px; }
+.copy p { margin-top: 16px; font-size: 19px; line-height: 1.45; color: #424245; max-width: 640px; }
 .feature.alt .copy p { color: #1d1d1f; }
 
-figure img {
+figure img,
+figure video {
   width: 100%;
   height: auto;
   display: block;
@@ -126,7 +126,10 @@ figure img {
   background: #fff;
 }
 
-.feature:not(.alt) figure img { background: var(--alt); }
+figure a { display: block; }
+
+.feature:not(.alt) figure img,
+.feature:not(.alt) figure video { background: var(--alt); }
 
 figcaption {
   margin-top: 12px;
@@ -210,9 +213,6 @@ footer {
 }
 
 @media (min-width: 900px) {
-  .feature-grid { grid-template-columns: 0.85fr 1.15fr; gap: 72px; }
-  .feature-grid.reverse { grid-template-columns: 1.15fr 0.85fr; }
-  .feature-grid.reverse .copy { order: 2; }
   .topics { grid-template-columns: repeat(3, 1fr); gap: 32px; }
 }
 
