@@ -276,6 +276,20 @@ section h2::after {
   color: var(--blue);
 }
 
+.pub-list .badge {
+  display: inline-block;
+  margin-left: 0.45rem;
+  padding: 0.05rem 0.42rem;
+  border: 1px solid var(--navy);
+  border-radius: 2px;
+  color: var(--navy);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  vertical-align: 0.18em;
+}
+
 .pub-list p {
   margin-top: 0.25rem;
   color: var(--muted);
