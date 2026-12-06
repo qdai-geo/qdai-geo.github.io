@@ -204,3 +204,48 @@ footer {
     padding: 3rem 1.25rem;
   }
 }
+
+.paper-figure {
+  margin: 0 auto 2.5rem;
+  max-width: 720px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.paper-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.paper-figure figcaption {
+  padding: 0.9rem 1.1rem 1.1rem;
+  font-size: 0.92rem;
+  color: #444;
+}
+
+.paper-figure a {
+  color: #0066cc;
+}
+
+.pub-list a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.pub-list a:hover strong {
+  color: #0066cc;
+}
+
+.pub-list .doi {
+  color: #0066cc;
+  font-size: 0.92rem;
+}
+
+.interests {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
