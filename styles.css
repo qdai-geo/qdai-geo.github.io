@@ -181,6 +181,23 @@ section h2::after {
   margin-top: 1rem;
 }
 
+#news {
+  background: #fff;
+}
+
+.news-item {
+  display: grid;
+  grid-template-columns: 6.2rem 1fr;
+  gap: 0.4rem 1.15rem;
+  align-items: baseline;
+}
+
+.news-item time {
+  font-weight: 700;
+  color: var(--navy);
+  font-variant-numeric: tabular-nums;
+}
+
 #research {
   background: var(--paper);
 }
@@ -388,7 +405,8 @@ footer {
 
   .interests,
   .contact-grid,
-  .pub-list li {
+  .pub-list li,
+  .news-item {
     grid-template-columns: 1fr;
   }
 
