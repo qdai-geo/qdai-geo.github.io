@@ -5,25 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Quanwei (David) Dai | Geotechnical Engineering & Computational Modeling</title>
   <meta name="description" content="Quanwei (David) Dai, postdoctoral researcher at City University of Hong Kong. Energy walls, multiphase flow in porous media, and DEM.">
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
 </head>
-<body>
+<body class="home">
   <header class="site-header">
     <nav>
-      <a class="logo" href="#hero">Quanwei (David) Dai</a>
+      <a class="logo" href="index.html">Quanwei (David) Dai</a>
       <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#news">News</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="#publications">Papers</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="index.html" aria-current="page">About</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="papers.html">Papers</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
+  <main>
   <section id="hero">
     <div class="hero-content">
       <p class="eyebrow">Geotechnical engineering · Computational modeling</p>
@@ -32,9 +33,9 @@
       <p class="affiliation">Department of Architecture and Civil Engineering<br>City University of Hong Kong</p>
       <ul class="hero-links">
         <li><a href="mailto:qdai.geo@gmail.com">Email</a></li>
-        <li><a href="https://scholar.google.com/citations?user=29Y4nk4AAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
-        <li><a href="https://www.linkedin.com/in/quanwei-dai-aa646b140" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://orcid.org/0000-0002-4962-2121" target="_blank" rel="noopener">ORCID</a></li>
+        <li><a href="https://scholar.google.com/citations?user=29Y4nk4AAAAJ">Google Scholar</a></li>
+        <li><a href="https://www.linkedin.com/in/quanwei-dai-aa646b140">LinkedIn</a></li>
+        <li><a href="https://orcid.org/0000-0002-4962-2121">ORCID</a></li>
       </ul>
     </div>
   </section>
@@ -46,174 +47,23 @@
       <p>I received my PhD from the Department of Civil Engineering at the University of Hong Kong, after an MSc in soil mechanics from Imperial College London, and then held a postdoctoral appointment at HKU before joining CityU. Current work includes fully coupled hydro-mechanical DEM, gravity and confinement effects on two-phase flow, and AI with OpenGL for 3D thermal geological models.</p>
     </div>
   </section>
-
-  <section id="news">
-    <div class="container">
-      <h2>News</h2>
-      <article class="news-item">
-        <time datetime="2026-06">June 2026</time>
-        <p>The PhD thesis received the Ringo Yu Prize for Best PhD Theses in Geotechnical Studies (Distinction), Hong Kong Institution of Engineers.</p>
-      </article>
-    </div>
-  </section>
-
-  <section id="research">
-    <div class="container wide">
-      <h2>Research</h2>
-
-      <div class="interests">
-        <article class="card">
-          <h3>Energy geostructures</h3>
-          <p>Thermo-mechanical performance of energy walls, geothermal diaphragm walls, and underground continuous walls under temperature change and long-term operation.</p>
-        </article>
-        <article class="card">
-          <h3>Multiphase flow and porous media</h3>
-          <p>Fully coupled hydro-mechanical simulation of multiphase flow in deformable porous media with DEM, including gravity, confinement, and the infiltration–fracturing transition.</p>
-        </article>
-        <article class="card">
-          <h3>Computation and visualization</h3>
-          <p>Implicit hydro-mechanical solvers, and AI with OpenGL for 3D thermal geological models of geothermal systems and underground structures.</p>
-        </article>
-        <article class="card">
-          <h3>Sustainable underground infrastructure</h3>
-          <p>Design-oriented assessment of shallow geothermal systems built into retaining structures, with serviceability kept in view alongside energy yield.</p>
-        </article>
-      </div>
-
-      <figure class="paper-figure">
-        <video src="capillary-fingering.mp4" poster="capillary-poster.jpg" autoplay muted loop playsinline controls></video>
-        <figcaption>
-          Capillary fingering in fixed-grain porous media. Dai, Duan, and Kwok, <em>Journal of Computational Physics</em> 539, 114253 (2025). <a href="https://doi.org/10.1016/j.jcp.2025.114253">doi</a>
-        </figcaption>
-      </figure>
-
-      <figure class="paper-figure">
-        <video src="viscous-fingering.mp4" poster="viscous-poster.jpg" autoplay muted loop playsinline controls></video>
-        <figcaption>
-          Viscous fingering in fixed-grain porous media. Dai, Duan, and Kwok, <em>Journal of Computational Physics</em> 539, 114253 (2025). <a href="https://doi.org/10.1016/j.jcp.2025.114253">doi</a>
-        </figcaption>
-      </figure>
-
-      <figure class="paper-figure">
-        <video src="grain-displacement.mp4" poster="grain-displacement-poster.jpg" autoplay muted loop playsinline controls></video>
-        <figcaption>
-          Fluid-driven grain displacement in movable-grain porous media. Dai, Duan, and Kwok, <em>Journal of Computational Physics</em> 539, 114253 (2025). <a href="https://doi.org/10.1016/j.jcp.2025.114253">doi</a>
-        </figcaption>
-      </figure>
-
-      <figure class="paper-figure">
-        <a href="energy-wall-model.jpg" target="_blank" rel="noopener">
-          <img src="energy-wall-model.jpg" alt="Thermo-mechanical model of an energy wall with internal airflow.">
-        </a>
-        <figcaption>
-          Thermo-mechanical model of an energy wall with internal airflow. Dai, Rotta Loria, and Choo, <em>Renewable Energy</em> 197, 1069–1080 (2022). <a href="https://doi.org/10.1016/j.renene.2022.07.135">doi</a>
-        </figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section id="publications">
-    <div class="container">
-      <h2>Papers</h2>
-      <ol class="pub-list">
-        <li>
-          <span class="year">2026</span>
-          <div>
-            <a href="https://doi.org/10.1063/5.0301288"><strong>Confinement-controlled infiltration–fracturing transition in two-phase flow through deformable porous media</strong></a>
-            <span class="badge">Featured</span>
-            <p>Q. Dai, C.Y. Kwok, K. Duan. <em>Physics of Fluids</em> 38, 013357. Selected featured article.</p>
-            <a class="doi" href="https://doi.org/10.1063/5.0301288">doi:10.1063/5.0301288</a>
-          </div>
-        </li>
-        <li>
-          <span class="year">2025</span>
-          <div>
-            <a href="https://doi.org/10.1016/j.jcp.2025.114253"><strong>Fully coupled implicit hydro-mechanical multiphase flow simulation in deformable porous media using DEM</strong></a>
-            <p>Q. Dai, K. Duan, C.Y. Kwok. <em>Journal of Computational Physics</em> 539, 114253.</p>
-            <a class="doi" href="https://doi.org/10.1016/j.jcp.2025.114253">doi:10.1016/j.jcp.2025.114253</a>
-            <a class="doi" href="https://arxiv.org/abs/2408.17100">arXiv</a>
-          </div>
-        </li>
-        <li>
-          <span class="year">2025</span>
-          <div>
-            <a href="https://hub.hku.hk/handle/10722/363974"><strong>Multiphase flow simulation in deformable porous media using DEM</strong></a>
-            <p>Q. Dai. PhD thesis, The University of Hong Kong. Ringo Yu Prize (Distinction), HKIE, 2026.</p>
-            <a class="doi" href="https://hub.hku.hk/handle/10722/363974">HKU Scholars Hub</a>
-          </div>
-        </li>
-        <li>
-          <span class="year">2024</span>
-          <div>
-            <a href="https://doi.org/10.1063/5.0242677"><strong>Visualization and characterization of capillary-to-viscous transition in fluid-induced granular deformation</strong></a>
-            <p>F. Ke, Q. Dai, C.Y. Kwok, K. Duan. <em>Physics of Fluids</em> 36, 123333.</p>
-            <a class="doi" href="https://doi.org/10.1063/5.0242677">doi:10.1063/5.0242677</a>
-          </div>
-        </li>
-        <li>
-          <span class="year">2023</span>
-          <div>
-            <a href="https://doi.org/10.1007/s11440-022-01579-5"><strong>Mechanical assessment of energy wall in the long term</strong></a>
-            <p>Q. Dai, D. Zhang, Z. Li. <em>Acta Geotechnica</em> 18, 1–34. Open access.</p>
-            <a class="doi" href="https://doi.org/10.1007/s11440-022-01579-5">doi:10.1007/s11440-022-01579-5</a>
-          </div>
-        </li>
-        <li>
-          <span class="year">2022</span>
-          <div>
-            <a href="https://doi.org/10.1016/j.renene.2022.07.135"><strong>Effects of internal airflows on the heat exchange potential and mechanics of energy walls</strong></a>
-            <p>Q. Dai, A.F. Rotta Loria, J. Choo. <em>Renewable Energy</em> 197, 1069–1080.</p>
-            <a class="doi" href="https://doi.org/10.1016/j.renene.2022.07.135">doi:10.1016/j.renene.2022.07.135</a>
-          </div>
-        </li>
-        <li>
-          <span class="year">2019</span>
-          <div>
-            <a href="https://doi.org/10.1016/j.tust.2019.103113"><strong>Long-term mechanical performance of geothermal diaphragm walls in stiff clay</strong></a>
-            <p>Q. Dai, Z. Li. <em>Tunnelling and Underground Space Technology</em> 94, 103113.</p>
-            <a class="doi" href="https://doi.org/10.1016/j.tust.2019.103113">doi:10.1016/j.tust.2019.103113</a>
-          </div>
-        </li>
-      </ol>
-      <p class="scholar-row"><a class="btn" href="https://scholar.google.com/citations?user=29Y4nk4AAAAJ" target="_blank" rel="noopener">Google Scholar</a></p>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="container">
-      <h2>Contact</h2>
-      <p class="contact-lead">Department of Architecture and Civil Engineering, City University of Hong Kong</p>
-      <dl class="contact-grid">
-        <div>
-          <dt>Email</dt>
-          <dd><a href="mailto:qdai.geo@gmail.com">qdai.geo@gmail.com</a></dd>
-        </div>
-        <div>
-          <dt>Location</dt>
-          <dd>Hong Kong</dd>
-        </div>
-        <div>
-          <dt>LinkedIn</dt>
-          <dd><a href="https://www.linkedin.com/in/quanwei-dai-aa646b140" target="_blank" rel="noopener">quanwei-dai</a></dd>
-        </div>
-        <div>
-          <dt>ORCID</dt>
-          <dd><a href="https://orcid.org/0000-0002-4962-2121" target="_blank" rel="noopener">0000-0002-4962-2121</a></dd>
-        </div>
-        <div>
-          <dt>GitHub</dt>
-          <dd><a href="https://github.com/qdai-geo" target="_blank" rel="noopener">qdai-geo</a></dd>
-        </div>
-        <div>
-          <dt>X</dt>
-          <dd><a href="https://x.com/qdai_geo" target="_blank" rel="noopener">@qdai_geo</a></dd>
-        </div>
-      </dl>
-    </div>
-  </section>
+  </main>
 
   <footer>
     <p>&copy; 2026 Quanwei (David) Dai</p>
   </footer>
+  <script>
+    (function () {
+      var pages = {
+        "#news": "news.html",
+        "#research": "research.html",
+        "#publications": "papers.html",
+        "#papers": "papers.html",
+        "#contact": "contact.html"
+      };
+      var next = pages[location.hash];
+      if (next) location.replace(next);
+    })();
+  </script>
 </body>
 </html>
